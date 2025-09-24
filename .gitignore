@@ -1,0 +1,76 @@
+# =========================
+# General OS / Editor Files
+# =========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Editor backups and configs
+*.swp
+*.swo
+*.swn
+*~.nib
+*.bak
+*.tmp
+*.log
+
+# =========================
+# Go / Go binaries
+# =========================
+bin/
+pkg/
+*.exe
+*.exe~
+*.out
+*.o
+*.a
+*.so
+
+# Go modules cache
+vendor/
+go.sum
+go.mod
+
+# =========================
+# Python / scripts (optional if any)
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# ProjectDiscovery tools generated files
+# =========================
+# If your installer downloads tools
+$HOME/go/bin/
+$HOME/go/pkg/
+$HOME/go/src/
+
+# =========================
+# IDE / Editor configs
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.tmp
+*.cache
+
+# =========================
+# GitHub workflows (optional ignore)
+# =========================
+.github/workflows/*.yml
