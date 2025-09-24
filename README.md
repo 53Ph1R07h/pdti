@@ -1,4 +1,4 @@
-# ProjectDiscovery Tools Installer 🚀
+# ProjectDiscovery Recon Tools Installer 🚀
 
 This is a one-shot installer for all [ProjectDiscovery](https://projectdiscovery.io) open source tools.
 
